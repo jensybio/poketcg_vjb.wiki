@@ -1,3 +1,5 @@
+# Adding a New NPC Named "Proto" to Mason's Lab
+
 ### Step-by-Step Guide
 
 #### 1. Define the NPC's Data

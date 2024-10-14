@@ -55,7 +55,7 @@ Create a script for the NPC to execute when interacted with.
 ; Define the script for the testing NPC
 Script_Proto:
 	start_script
-	print_npc_text ProtoNPCText1
+	print_npc_text ProtoNPCText
 	quit_script_fully
 ```
 
@@ -116,11 +116,7 @@ NPC_CONSTANTS = [
     "NPC_TECH4",
     "NPC_TECH5",
     # ... other NPC constants ...
-   
-
- "
-
-NPC_PROTO",  # Add the new NPC constant here
+    "NPC_PROTO",  # Add the new NPC constant here
 ]
 ```
 

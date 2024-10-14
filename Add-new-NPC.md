@@ -55,7 +55,7 @@ Create a script for the NPC to execute when interacted with.
 ; Define the script for the testing NPC
 Script_Proto:
 	start_script
-	print_npc_text ProtoNPCText
+	print_npc_text ProtoNPCText1
 	quit_script_fully
 ```
 
@@ -65,7 +65,7 @@ Add entries for the new NPC's text and name.
 
 #### [src/text/text_offsets.asm](src/text/text_offsets.asm)
 ```assembly
-	textpointer ProtoNPCText                                     ; Add the new text pointer here
+	textpointer ProtoNPCText1                                     ; Add the new text pointer here
 	textpointer ProtoNPCName                                     ; Add the new name pointer here
 ```
 
@@ -75,8 +75,12 @@ Add the actual text and name that will be displayed by the NPC.
 
 #### [src/text/text14.asm](src/text/text14.asm)
 ```assembly
-ProtoNPCText:
-	text "Hello! I'm here to help you test new features."
+ProtoNPCText1:
+	text "Hello. My name is Proto."
+	line "I'm Jensybio's NPC"
+	line "assistant in the game."
+	line "They use me to test a"
+	line "variety of features."
 	done
 
 ProtoNPCName:

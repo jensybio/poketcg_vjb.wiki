@@ -92,7 +92,7 @@ ProtoNPCName:
 
 Add the new NPC constant.
 
-#### [src/data/npc_constants.asm](src/data/npc_constants.asm)
+#### [src/data/constants/npc_constants.asm](src/data/constants/npc_constants.asm)
 ```assembly
 const NPC_DRMASON
 const NPC_SAM
@@ -109,7 +109,7 @@ const NPC_PROTO  ; Add the new NPC constant here
 
 Add the new NPC constant to the Python script.
 
-#### [src/constants.py](src/constants.py)
+#### [tools/constants.py](tools/constants.py)
 ```python
 NPC_CONSTANTS = [
     "NPC_DRMASON",
